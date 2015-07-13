@@ -1,6 +1,3 @@
-Specification
-===============
-
 In an effort to take advantage of the pre-existing knowledge of typeahead 
 users, the behavior of the autocomplete.js UI is modeled after google.com's search 
 box.
